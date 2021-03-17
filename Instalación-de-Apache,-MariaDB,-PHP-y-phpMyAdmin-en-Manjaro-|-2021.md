@@ -2,6 +2,13 @@
 
 LAMP es el acrónimo de _Linux, Apache, MariaDB y PHP._
 
+Versiones que se instalarán:
+   - Apache/2.4.46 
+   - MariaDB 10.5.9
+   - PHP 8.0.2  
+   - phpMyAdmin 5.1.0
+
+
 **1.- Actualizar el sistema**
 
 > _sudo pacman -Syyu_
@@ -28,6 +35,20 @@ Podemos ver si Apache se está ejecutando correctamente:
 
 Creamos una página web de prueba: 
 > _sudo nano /srv/http/index.html_
+
+Agrega la siguiente líneas:
+`<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta http-equiv="X-UA-Compatible" content="ie=edge" />
+  <title>Welcome</title>
+ </head>
+<body>
+  <h2>Welcome to my Web Server test page</h2>
+</body>
+</html>`
 
 Para probar si esta funcionando correctamente podemos escribir en el navegador:
 > _http://localhost_
