@@ -1,4 +1,4 @@
-### **Hola en este pequeño tutorial te vengo a enseñar a instalar una pila LAMP en nuestro manjaro.**
+**Hola en este pequeño tutorial te vengo a enseñar a instalar una pila LAMP en nuestro manjaro.**
 
 LAMP es el acrónimo de _Linux, Apache, MariaDB y PHP._
 
